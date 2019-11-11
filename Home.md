@@ -11,6 +11,10 @@ How blockchain uses P2P network, is explained here
 
 [Libp2p](https://github.com/libp2p) provides p2p implementation in multiple languages. This has been widely used by projects like [Exonum](https://github.com/exonum/exonum), [Substrate](https://github.com/paritytech/substrate).
 
+Types of messages between nodes
+* Propose a new transaction (valid state change)
+* Propose a new block
+
 ##  Storage
 Rocksdb (https://github.com/facebook/rocksdb) is used to persist the data locally in nodes.
 This has been used by blockchain implementations like libra and exonum.
