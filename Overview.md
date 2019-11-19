@@ -1,9 +1,9 @@
 ## What is simpleblockchain
-What
+What \
 Objectives
 
 ## Architectural components
-Smart contract
-REST APIs
-Consensus
+Smart contract\
+REST APIs\
+Consensus\
 Storage
