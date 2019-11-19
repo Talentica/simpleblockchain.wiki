@@ -22,3 +22,7 @@ Network and messaging\
 Block structure\
 Consensus\
 Finality and fork resolution
+
+## Threat model/Possible attacks
+Sybil attack
+Replay attack
