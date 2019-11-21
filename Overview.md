@@ -5,17 +5,20 @@ The framework is written in Rust programming language. Use can write smart contr
 
 ## Architectural components
 These are the architecture components of the framework
-* Networking component - Using p2p networking component, blockchain nodes communicate to each other
- messaging 
+* Networking component - Using p2p networking component, blockchain nodes communicate to each other.
+Based on the functionality there are 3 types of nodes possible
+  * Full node
+  * Validator node
+  * light node
+  These nodes and their functionalities will be described in later section
+
+* Storage component - Every node persists the blockchain state 
 Smart contract\
 REST APIs\
 Consensus\
 Storage
 
-Based on the functionality there are 3 types of nodes possible
-* Full node
-* Validator node
-* light node
+
 
 
 ## Modularity
