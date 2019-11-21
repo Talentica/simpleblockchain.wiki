@@ -1,13 +1,22 @@
 ## What is simpleblockchain
-What \
-Objectives\
-Account based vs UTXO
+### What
+Simpleblockchain is a modular framework to build your own permissioned blockchain and build applications on top of that.
+The framework is written in Rust programming language. Use can write smart contracts in Rust using this framework. Examples of smart contracts could be cryptocurrency application or a game of battleship etc.
 
 ## Architectural components
+These are the architecture components of the framework
+* Networking component - Using p2p networking component, blockchain nodes communicate to each other
+ messaging 
 Smart contract\
 REST APIs\
 Consensus\
 Storage
+
+Based on the functionality there are 3 types of nodes possible
+* Full node
+* Validator node
+* light node
+
 
 ## Modularity
 Smart contract module\
