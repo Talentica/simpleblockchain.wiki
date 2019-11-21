@@ -12,7 +12,12 @@ Based on the functionality there are 3 types of nodes possible
   * light node
   These nodes and their functionalities will be described in later section
 
-* Storage component - Every node persists the blockchain state 
+* Storage component - The current implementation uses RocksDB object datastore to persist the blockchain state.
+The basic objects supported by the framework are
+  * list
+  * map
+  * set
+
 Smart contract\
 REST APIs\
 Consensus\
