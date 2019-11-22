@@ -13,8 +13,15 @@ Based on the functionality there are 3 types of nodes possible
   
   These nodes and their functionalities will be described in later section
 
-* Storage component - The current implementation uses RocksDB object datastore to persist the blockchain state. Transactions in blocks are stored as [Patricia tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree). The global blockchain state is also stored in another Patricia tree
+* Storage component - The current implementation uses RocksDB object datastore to persist the blockchain state. Transactions in blocks are stored as [Patricia tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree). The global blockchain state is also stored in another Patricia tree. Root hash of these are added to the block header.
 
+  Block has this structure
+\
+  Block = block header + block data
+\
+  Block header = block number + prev block number + signer pub key + TODO (aggregated signature of validators)/consensus outcome + txn patricia tree root + state patricia tree root + custom data by smart contract/service (patricia tree root)
+\
+  Block data = 
 
 Smart contract\
 REST APIs\
