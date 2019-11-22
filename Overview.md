@@ -1,5 +1,5 @@
 ## What is simpleblockchain
-### What
+
 Simpleblockchain is a modular framework to build your own permissioned blockchain and build applications on top of that.
 The framework is written in Rust programming language. User can write smart contracts in Rust using this framework. Examples of smart contracts could be cryptocurrency application or a game of battleship etc.
 
@@ -13,11 +13,8 @@ Based on the functionality there are 3 types of nodes possible
   
   These nodes and their functionalities will be described in later section
 
-* Storage component - The current implementation uses RocksDB object datastore to persist the blockchain state.
-The basic objects supported by the framework are
-  * list
-  * map
-  * set
+* Storage component - The current implementation uses RocksDB object datastore to persist the blockchain state. Transactions in blocks are stored as [Patricia tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree). The global blockchain state is also stored in another Patricia tree
+
 
 Smart contract\
 REST APIs\
