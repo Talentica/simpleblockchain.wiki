@@ -21,7 +21,7 @@ Based on the functionality there are 3 types of nodes possible
 \
   Block header = block number + prev block number + signer pub key + TODO (aggregated signature of validators)/consensus outcome + txn patricia tree root + state patricia tree root + custom data by smart contract/service (patricia tree root)
 \
-  Block data = 
+  Block data = block header + header signature + transactions + custom data by smart contract
 
 Smart contract\
 REST APIs\
