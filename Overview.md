@@ -23,7 +23,14 @@ Based on the functionality there are 3 types of nodes possible
 \
   Block data = block header + header signature + transactions + custom data by smart contract
 
-Smart contract\
+TODO:
+Identify all object stores to address all possible queries. e.g. tx id - transaction data, address - all txn etc.
+
+This storage model is account based system by default. User application can add UTXO state in the smart contract. But there is no global state of UTXO pool.
+
+* Application/Service - User is responsible to define Application/service/smart contract in Rust language. As of now smart contract wont be stored on blockchain (this will need a run time to be defined in the framework, so that it can run across different platforms). These should be deployed on every validator node ensuring it registers with the framework. Each app/smart contract should have a unique id, all the addresses will have 3 bytes of hash(app id) as prefix. Using this address access can be checked and restricted.
+This will also help in grouping states for an app within state trie.
+
 REST APIs\
 Consensus\
 Storage
