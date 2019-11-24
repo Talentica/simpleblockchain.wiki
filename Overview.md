@@ -23,28 +23,22 @@ Based on the functionality there are 3 types of nodes possible
 \
   Block data = block header + header signature + transactions + custom data by smart contract
 
-TODO:
-Identify all object stores to address all possible queries. e.g. tx id - transaction data, address - all txn etc.
-
-This storage model is account based system by default. User application can add UTXO state in the smart contract. But there is no global state of UTXO pool.
+  TODO: Identify all object stores to address all possible queries. e.g. tx id - transaction data, address - all txn etc. This storage model is account based system by default. User application can add UTXO state in the smart contract. But there is no global state of UTXO pool.
 
 * Application/Service - User is responsible to define Application/service/smart contract in Rust language. As of now smart contract wont be stored on blockchain (this will need a run time to be defined in the framework, so that it can run across different platforms). These should be deployed on every validator node ensuring it registers with the framework. Each app/smart contract should have a unique id, all the addresses will have 3 bytes of hash(app id) as prefix. Using this address access can be checked and restricted.
 This will also help in grouping states for an app within state trie.
 
-As a part of application/smart contract, user should define set of states, state transfer functions as transactions to be executed on the stored states and set of validations to applied before doing state changes.
+   As a part of application/smart contract, user should define set of states, state transfer functions as transactions to be executed on the stored states and set of validations to applied before doing state changes. Frameworks provides interface for the application to add custom data at block-level as well like timestamp etc.
 
-Frameworks provides interface for the application to add custom data at block-level as well like timestamp etc.
-
-Transaction = header + payload
-header = 
-Nonce is to be added to transaction header to avoid replay attack.
+  Transaction = header + payload
+  header = 
+  Nonce is to be added to transaction header to avoid replay attack.
 
 * REST APIs - Client application can access the blockchain functionality over REST API layer. Every fullnode will listen for client connection over HTTP/S.
-TODO: how to map transactions submitted by client to specific app/smart contract. In case of ethereum, a contract is instantiated and functions are invoked, but that requires contract to be deployed over blockchain. Some routing mechanism is to be deviced here.
+
+  TODO: How to map transactions submitted by client to specific app/smart contract. In case of ethereum, a contract is instantiated and functions are invoked, but that requires contract to be deployed over blockchain. Some routing mechanism is to be deviced here.
 
 * Consensus - Blockchain consensus involves 2 steps, select blockchain proposer and getting validators' consensus on the proposed block. End user can implement any consensus mechanism and register the consensus implementation with the validators. Block creation logic is part of the framework, this logic takes care of handling transaction dependencies if any while grouping the transactions together in a block
-
-
 
 
 ## Modularity
