@@ -39,8 +39,11 @@ Transaction = header + payload
 header = 
 Nonce is to be added to transaction header to avoid replay attack.
 
-REST APIs\
-Consensus\
+* REST APIs - Client application can access the blockchain functionality over REST API layer. Every fullnode will listen for client connection over HTTP/S.
+TODO: how to map transactions submitted by client to specific app/smart contract. In case of ethereum, a contract is instantiated and functions are invoked, but that requires contract to be deployed over blockchain. Some routing mechanism is to be deviced here.
+
+* Consensus - Blockchain consensus involves 2 steps, select blockchain proposer and getting validators' consensus on the proposed block. End user can implement any consensus mechanism and register the consensus implementation with the validators. 
+
 Storage
 
 
