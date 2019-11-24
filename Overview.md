@@ -31,6 +31,14 @@ This storage model is account based system by default. User application can add 
 * Application/Service - User is responsible to define Application/service/smart contract in Rust language. As of now smart contract wont be stored on blockchain (this will need a run time to be defined in the framework, so that it can run across different platforms). These should be deployed on every validator node ensuring it registers with the framework. Each app/smart contract should have a unique id, all the addresses will have 3 bytes of hash(app id) as prefix. Using this address access can be checked and restricted.
 This will also help in grouping states for an app within state trie.
 
+As a part of application/smart contract, user should define set of states, state transfer functions as transactions to be executed on the stored states and set of validations to applied before doing state changes.
+
+Frameworks provides interface for the application to add custom data at block-level as well like timestamp etc.
+
+Transaction = header + payload
+header = 
+Nonce is to be added to transaction header to avoid replay attack.
+
 REST APIs\
 Consensus\
 Storage
