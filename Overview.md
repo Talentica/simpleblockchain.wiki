@@ -40,6 +40,9 @@ This will also help in grouping states for an app within state trie.
 
 * Consensus - Blockchain consensus involves 2 steps, select blockchain proposer and getting validators' consensus on the proposed block. End user can implement any consensus mechanism and register the consensus implementation with the validators. Block creation logic is part of the framework, this logic takes care of handling transaction dependencies if any while grouping the transactions together in a block
 
+Consensus process should have a separate private key for validation on validator nodes. All the messages will be signed using this key. 
+
+  TODO: Define a mechanism for adding/removing a validator node.
 
 ## Modularity
 Smart contract module\
