@@ -80,5 +80,5 @@ Based on the type of nodes overall processing is different, there are 3 types of
 TODO: Fork resolution mechanism in the framework.
 
 ## Threat model/Possible attacks
-Sybil attack
-Replay attack
+* Sybil attack
+* Replay attack
