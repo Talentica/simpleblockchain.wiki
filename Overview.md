@@ -55,24 +55,23 @@ Based on the type of nodes overall processing is different, there are 3 types of
   * Full node - These nodes are responsible for forwarding the messages to peers over p2p. On booting up these nodes join p2p network and subscribe to transaction creation and new block creation events, if the block/transactions are valid (signature check ?) then publish those events to peers. On receiving new block event, the block is executed locally making the required state changes in storage. These node dont take part in consensus process.
 
   These are the processing steps for a full node
-    - Connect to peers on start
-    - Subscribe to new block and new transaction events (Need to device mechanism to avoid duplicate messages flooding)
-    - Verify new txn sanctity (only signature) if valid publish to peers
-    - Verify new block sanctity, if valid update states and propagate block to peers
+    * Connect to peers on start
+    * Subscribe to new block and new transaction events (Need to device mechanism to avoid duplicate messages flooding)
+    * Verify new txn sanctity (only signature) if valid publish to peers
+    * Verify new block sanctity, if valid update states and propagate block to peers
 
   * Validator node - These nodes are full node + take part in consensus processing. 
   
   Processing steps are
-    - Connect to peers on start
-    - Connect to peer validators on start
-    - Ensure states are up to date, if yes start the consensus processing
-    - Subscribe to new block and new transaction events
-    - On new txn verify the sanctity if valid add to transaction pool/queue
-    - On new block, verify the block sanctity, if valid update the local state and propagate block to peers
-    - If selected as block proposer, gather the transaction and run consensus logic
+    * Connect to peers on start
+    * Connect to peer validators on start
+    * Ensure states are up to date, if yes start the consensus processing
+    * Subscribe to new block and new transaction events
+    * On new txn verify the sanctity if valid add to transaction pool/queue
+    * On new block, verify the block sanctity, if valid update the local state and propagate block to peers
+    * If selected as block proposer, gather the transaction and run consensus logic
     
-   
-  
+     
   * light node - TODO define light processing - This is a bit of a research area. (zero knowledge based validation ?).
 
 
