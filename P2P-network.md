@@ -4,6 +4,7 @@
 * This layer should also support messaging among the peers using publisher subscriber mechanism
 * It should also support state/data sync-up among the nodes
 
-## P2P network support
+### P2P network support
 Statically defined peer list for the network. Peer discovery example in JS is given here, [peer discovery](https://github.com/libp2p/js-libp2p/tree/master/examples/discovery-mechanisms)
+
 
