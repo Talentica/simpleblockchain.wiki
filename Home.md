@@ -11,3 +11,9 @@ There are a few blockchain frameworks available to build blockchain app, but non
 ## Usecases
 
 ## FAQs
+
+* Is this a blockchain
+
+  No this is a framework to build blockchain
+
+*
