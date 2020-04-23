@@ -2,7 +2,7 @@
 Simpleblockchain is a framework to build blockchain applications.
 
 ## Need for another framework
-There are a few blockchain frameworks available to build blockchain app, but none of them are modular and simple enough to enable custom functionalities. Blockchain developers need to understand the complex framework for developing and integrating custom component like consensus or security protocol.
+There are a few blockchain frameworks available to build blockchain app, but none of them is modular and simple enough to enable custom functionalities. Blockchain developers need to put efforts understanding the complex framework for developing and integrating custom component like consensus or security protocol.
 
 This framework enables blockchain developer to integrate these custom component easily.
 
